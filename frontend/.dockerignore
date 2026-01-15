@@ -1,0 +1,50 @@
+# Git and Docker files (prevent from entering build context)
+.git/
+.gitignore
+Containerfile
+.dockerignore
+
+# Dependencies (installed in Dockerfile)
+node_modules/
+
+# Development files
+README.md
+*.md
+
+# Logs and debugging
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files (avoid copying sensitive .env files)
+.env
+.env.*
+!.env.example
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Testing artifacts
+coverage/
+.nyc_output/
+
+# Vite specific cache and build info
+.vite/
+# dist/ # Typically generated inside the build stage, so not needed to ignore if COPY . . is used before build
+dist-ssr/ # If not part of the final image
+*.local
+*.tsbuildinfo
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

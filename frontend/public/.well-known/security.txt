@@ -1,0 +1,16 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Contact: mailto:info@simonemiglio.eu
+Expires: 2026-06-01T00:00:00.000Z
+Encryption: https://simonemiglio.eu/.well-known/pgp-key.txt
+Canonical: https://simonemiglio.eu/.well-known/security.txt
+Preferred-Languages: it, en
+
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSWJVBclRWZPfT9vKLb4VhR1auJTwUCaUE7tAAKCRDb4VhR1auJ
+Ty61AQC7QssZh65wiEdc7CSrDQlaoTmdNgvaBYIghezuunetUgD9HTY2zjD57vZc
+fOPvKzfEq8kn9sYYIwc09dCKLyWFdwQ=
+=8VSa
+-----END PGP SIGNATURE-----

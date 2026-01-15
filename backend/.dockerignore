@@ -1,0 +1,55 @@
+# Git and Docker files
+.git/
+.gitignore
+Containerfile
+.dockerignore
+
+# Dependencies (installed in Dockerfile)
+node_modules/
+
+# Bun-specific
+# bun.lockb # Your Containerfile copies `bun.lock`. If `bun.lockb` is the actual lockfile, DO NOT ignore it here and update Containerfile.
+# If `bun.lock` is correct, then ignoring `bun.lockb` is fine.
+**/*.bun # Bun's internal files or cache, not needed in build context.
+
+# Development files
+README.md
+*.md
+
+# Logs and debugging
+logs/
+*.log
+
+# Environment files (avoid copying sensitive .env files into the image)
+.env
+.env.*
+!.env.example
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts not needed in the final image / or generated inside
+# dist/
+# build/
+*.tsbuildinfo
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Miscellaneous
+*.pem
+*.trace
+*.zip
+*.tar.gz
+*.tgz

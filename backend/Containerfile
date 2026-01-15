@@ -1,0 +1,25 @@
+# Use the official Bun image as the base
+FROM docker.io/oven/bun:latest AS base
+WORKDIR /usr/src/app
+
+# Copy lockfile and package.json (with proper spacing)
+COPY bun.lock ./
+COPY package.json ./
+
+# Install production dependencies using the lockfile for reproducibility
+RUN bun install --production --frozen-lockfile
+
+# Copy application code and TypeScript configuration
+COPY tsconfig.json ./
+COPY src ./src
+
+# Set environment to production
+ENV NODE_ENV=production
+
+# Expose the port the application will run on
+EXPOSE 3000
+
+# Command to run the application
+# Since your package.json has "dev": "bun run --watch src/index.ts"
+# For production, we want to run without --watch
+CMD ["bun", "src/index.ts"]
